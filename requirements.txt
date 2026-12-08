@@ -1,0 +1,4 @@
+curl_cffi
+websocket-client
+pycryptodome
+requests

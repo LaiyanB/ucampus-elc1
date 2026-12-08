@@ -1,0 +1,19 @@
+# credentials / session — never commit
+.portal_token.json
+.sso_ticket.json
+.ucontent_session.json
+.env
+
+# personal progress data
+prog_*.json
+
+# voice model + audio (large / binary; download separately)
+*.onnx
+*.wav
+*.mp3
+piper/
+
+# python / logs
+__pycache__/
+*.pyc
+*.log

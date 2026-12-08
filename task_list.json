@@ -1,0 +1,3756 @@
+{
+ "ic": [
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Try it out",
+   "groupId": "630297cab001cfc",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Self-assessment",
+   "groupId": "65f889e5c0010bf",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "6302992b600123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65af405f6000d13",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise",
+   "groupId": "65affce57000d13",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "6302999f9001cfc",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65b008c42010878",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 3",
+   "groupId": "65b00d81a010878",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Sharing your ideas",
+   "groupId": "630299f78001cfc",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "63029a520001cfc",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65f27f3f40010bf",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 3",
+   "groupId": "65f27f48a0010bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "63026fe7800123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65f967aa4000d39",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "630277651001cfc",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65b03a6d4000878",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Sharing your ideas",
+   "groupId": "63029b946001cfc",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "65f9a4054020d39",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "65f9a4054040d39",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 3",
+   "groupId": "65f9a4054060d39",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise",
+   "groupId": "65f9b863e000d39",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Structure your conversation",
+   "groupId": "63e135fad00123f",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Enhance your language-More examples",
+   "groupId": "63e136048001cfc",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Present your conversation",
+   "groupId": "63e13617f00123f",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise",
+   "groupId": "65f8c4beb000d39",
+   "base": "text-macth",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise",
+   "groupId": "63029d61f00123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Self-reflection",
+   "groupId": "63029ccc4001cfc",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 1",
+   "groupId": "63029c6de001cfc",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 2",
+   "groupId": "674c0df5300078a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 3",
+   "groupId": "674c0e69c00078a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 4",
+   "groupId": "674c8206200078a",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6302399e900123f",
+   "name": "Exercise 5",
+   "groupId": "674c84b5400010b",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Try it out",
+   "groupId": "630a1c1c00d1d1a",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Self-assessment",
+   "groupId": "683343b7d000e91",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Getting the idea",
+   "groupId": "630a1c1c01a1d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "66bfbf4710010bf",
+   "base": "oral-personal-state,oral-personal-state,oral-personal-state",
+   "question_num": 3,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "677d8a10600123f",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a1c1c0221d1a",
+   "base": "basic-scoop-content-dropdown",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "66bfc8166000d39",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 3",
+   "groupId": "66bfc83900010bf",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a1c1c0261d1a",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a1c1c02a1d1a",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "66c62f2cb0010bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 3",
+   "groupId": "66c62f5b5000d39",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "66bffeed7080d39",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "66bffeed70a0d39",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a1c1c1041d1a",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "66c014e26000d39",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a1c1c10b1d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "6710b1fcd011e13",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "6710b1fcd031e13",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 3",
+   "groupId": "6710b1fcd051e13",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise",
+   "groupId": "66c0261010910bf",
+   "base": "multichoice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Organize your ideas",
+   "groupId": "66c0261010f10bf",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Draft your response email-More examples",
+   "groupId": "66c0261011110bf",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Share your response email",
+   "groupId": "66c0261011310bf",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise",
+   "groupId": "66c043ba30d10bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise",
+   "groupId": "66c043ba31110bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Self-reflection",
+   "groupId": "683345ff7000e91",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a1c1c12e1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 2",
+   "groupId": "68cd96427001e00",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 3",
+   "groupId": "68cd96725001e00",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 4",
+   "groupId": "68cda73620006f3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "New words, new worlds",
+   "unit_url": "630a1c1c0001d1a",
+   "name": "Exercise 5",
+   "groupId": "68cda90b8001e00",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Try it out",
+   "groupId": "630a2e1c20d1d1a",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Self-assessment",
+   "groupId": "66c65f9fb0210bf",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c21a1d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "66ca6a520000d39",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise ",
+   "groupId": "66ce7a5b1030d39",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c2221d1a",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "66ca7cb620010bf",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 3",
+   "groupId": "66ca7cc0e000d39",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a2e1c2261d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c22a1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "68cdb60a4001e00",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 3",
+   "groupId": "68cdb7f26001e00",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise",
+   "groupId": "630a2e1c3041d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c3081d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "66caabf380010bf",
+   "base": "multichoice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a2e1c30f1d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c3131d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "66cac03570010bf",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 3",
+   "groupId": "66cac04060010bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise",
+   "groupId": "66ce0f2c9010d39",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Plan the outline",
+   "groupId": "66ce14fb80110bf",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Write the script-More examples",
+   "groupId": "66ce150710110bf",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Rehearse and record your presentation",
+   "groupId": "66ce150f0010d39",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise",
+   "groupId": "66ce2e3d20110bf",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise",
+   "groupId": "66c66edd0020d39",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Self-reflection",
+   "groupId": "68333f590000787",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2e1c3321d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 2",
+   "groupId": "68cdc92c0001e00",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 3",
+   "groupId": "68cdc9b3c0006f3",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 4",
+   "groupId": "68cdd8cd80006f3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Taste life!",
+   "unit_url": "630a2e1c2001d1a",
+   "name": "Exercise 5",
+   "groupId": "68cdd9e5a0006f3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Try it out",
+   "groupId": "630a2eefc0d1d1a",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Self-assessment",
+   "groupId": "68334fd74000e91",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefc1a1d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "66e8a7b07001e13",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise",
+   "groupId": "67bff2b3a00123f",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefc221d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "66cfa35c1000d39",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 3",
+   "groupId": "66cfa3633000d39",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a2eefc261d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefc2a1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "66cfebff4000d39",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 3",
+   "groupId": "66cfec080000d39",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefd091d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "6838f3a47000e91",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefd0d1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "66d0305b2001e13",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a2eefd141d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefd181d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "66d04ff8d001e13",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 3",
+   "groupId": "66d04ff980018b1",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise",
+   "groupId": "6942524c40006b3",
+   "base": "basic-scoop-content-dropdown",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Enhance your language-More examples",
+   "groupId": "66d068fa30118b1",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Draft your family story",
+   "groupId": "66d0694070118b1",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Share your family story",
+   "groupId": "66d0694c00118b1",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise",
+   "groupId": "66d0a3a09011e13",
+   "base": "text-macth",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise",
+   "groupId": "630a2eefd2d1d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Self-reflection",
+   "groupId": "683945cd9000e91",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a2eefd371d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 2",
+   "groupId": "694054cb600192c",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 3",
+   "groupId": "69405534800192c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 4",
+   "groupId": "69406d55b00192c",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Handing it down",
+   "unit_url": "630a2eefc001d1a",
+   "name": "Exercise 5",
+   "groupId": "694070f6f00192c",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Try it out",
+   "groupId": "630a362da091d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Self-assessment",
+   "groupId": "6839670ef000787",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Before you read",
+   "groupId": "66d63a585021e13",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise",
+   "groupId": "630a362da161d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise ",
+   "groupId": "66d69ecd20318b1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a362da1e1d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 2",
+   "groupId": "66d6b04b2001e13",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 3",
+   "groupId": "66d6b06040018b1",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a362da221d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a362da261d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 2",
+   "groupId": "66d6cb9d40018b1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 3",
+   "groupId": "66d6cba9b001e13",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise",
+   "groupId": "630a362da321d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a362da391d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 2",
+   "groupId": "67c1b06a300123f",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a362da3d1d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a362da411d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 2",
+   "groupId": "69408de0a00192c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 3",
+   "groupId": "69409082b0006b3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise",
+   "groupId": "69425b17300192c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Organize your ideas",
+   "groupId": "67c1e999c00094e",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Write your script-More examples",
+   "groupId": "67c1e9d1900094e",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Deliver your speech",
+   "groupId": "67c1ec67200094e",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise",
+   "groupId": "671b921ed00053a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise",
+   "groupId": "630a362db101d1a",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Self-reflection",
+   "groupId": "671abb67d00053a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a362db1a1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 2",
+   "groupId": "6940ba52a00192c",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 3",
+   "groupId": "6940c249400192c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 4",
+   "groupId": "6940d75f400192c",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "The admirable",
+   "unit_url": "630a362d9001d1a",
+   "name": "Exercise 5",
+   "groupId": "6940d8a9c0006b3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Try it out",
+   "groupId": "630a36f21051d1a",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Self-assessment",
+   "groupId": "67c15e02502123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise",
+   "groupId": "630a36f21121d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise",
+   "groupId": "67b53483e00123f",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f211a1d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "67b53d78100094e",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 3",
+   "groupId": "67b53e22b00123f",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a36f211e1d1a",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f21221d1a",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "6940e3f7300192c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 3",
+   "groupId": "6940e565f00192c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f212e1d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "67b787a8800094e",
+   "base": "sequence,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 3",
+   "groupId": "67b788c0500123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f21351d1a",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "67b7b3a7100094e",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Sharing your ideas",
+   "groupId": "630a36f21391d1a",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f213d1d1a",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "6940ed2030006b3",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 3",
+   "groupId": "6940eff4b0006b3",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise",
+   "groupId": "69425f71600192c",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Organize your ideas",
+   "groupId": "67b93e4c500094e",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Enhance your language-More examples",
+   "groupId": "67b93f24d00094e",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Finish and share your post",
+   "groupId": "67b93f37200123f",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise",
+   "groupId": "67b95c0d600094e",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise",
+   "groupId": "630a36f22001d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Self-reflection",
+   "groupId": "67b96fc1b03123f",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 1",
+   "groupId": "630a36f220a1d1a",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 2",
+   "groupId": "6940fed7900192c",
+   "base": "material-banked-cloze",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 3",
+   "groupId": "6941024a800192c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 4",
+   "groupId": "694109e9e00192c",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ic",
+   "unit": "Go green!",
+   "unit_url": "630a36f20001d1a",
+   "name": "Exercise 5",
+   "groupId": "69410b56b00192c",
+   "base": "translation",
+   "question_num": 1,
+   "kind": "other"
+  }
+ ],
+ "ls": [
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Warming up",
+   "groupId": "70b260feb002ab2",
+   "base": "oral-personal-state",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 1",
+   "groupId": "6ea8bfd48002a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 2",
+   "groupId": "70b26f253002d58",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice",
+   "groupId": "7167ac81a0024c9",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 1",
+   "groupId": "6ea94024f022a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 2",
+   "groupId": "70b27403e002d58",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice",
+   "groupId": "7167ae8d60024c9",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 1",
+   "groupId": "6ed38447e020b0c",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 2",
+   "groupId": "70b28aa81002d58",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice",
+   "groupId": "7167aebcc002af7",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice 1",
+   "groupId": "713e4bde70020e5",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice 2",
+   "groupId": "6ea96335b002a2c",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral Practice",
+   "groupId": "713e47786002a89",
+   "base": "oral-sentence,oral-sentence,oral-sentence",
+   "question_num": 3,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "AI dialogue",
+   "groupId": "713e479a40020e5",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 1",
+   "groupId": "6ea965e9d002a2c",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 2",
+   "groupId": "71250586c002cb1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "News report",
+   "groupId": "6ea968aa4002a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 1",
+   "groupId": "6ea969546002a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Exercise 2",
+   "groupId": "70b29bac5002d58",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Gather information",
+   "groupId": "6ea96ba9f002a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice",
+   "groupId": "70db108b8002cf9",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Plan your presentation",
+   "groupId": "6eaa2022d002a2c",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Share with the class",
+   "groupId": "6eaa23115002a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Self-evaluation",
+   "groupId": "7167d6ab4002af7",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice 1 ",
+   "groupId": "6eaa2584e002a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice 2",
+   "groupId": "70db1cdea002cf9",
+   "base": "audio-learn,role-play",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Oral practice 3",
+   "groupId": "70db1e225002cb1",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "News report 1",
+   "groupId": "6eaa26d18002a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "News report 2",
+   "groupId": "712578947002cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Conversation",
+   "groupId": "71257b699002cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Passage",
+   "groupId": "712591051012cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "News report",
+   "groupId": "6eaa282c0002a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Conversation",
+   "groupId": "70db22342012cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "College: Survive and thrive",
+   "unit_url": "6ea8ba122002a2c",
+   "name": "Passage",
+   "groupId": "70db2290e012cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Warming up 1",
+   "groupId": "70db94134022cb1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d3a8b092a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 2",
+   "groupId": "6eb0d3a8b0d2a2c",
+   "base": "basic-scoop-content-dropdown",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice",
+   "groupId": "7167f74060024c9",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 1",
+   "groupId": "70dbc3113002cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 2",
+   "groupId": "70dbc36ea002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice",
+   "groupId": "7167fea0d002af7",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice 1",
+   "groupId": "6eb0d3a8b112a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice 2",
+   "groupId": "716803640002af7",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice",
+   "groupId": "71680e4b5002af7",
+   "base": "oral-sentence,oral-sentence,oral-sentence",
+   "question_num": 3,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "AI dialogue",
+   "groupId": "71680e9630024c9",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d3a8c052a2c",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 2",
+   "groupId": "712d22a6d002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "News report",
+   "groupId": "6eb0d3a8c0e2a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d3a8c122a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Exercise 2",
+   "groupId": "70e397985002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Gather information",
+   "groupId": "6eb0d3a8c1f2a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice",
+   "groupId": "70e3d3a16002cf9",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Plan your interview",
+   "groupId": "6eb0d3a8c222a2c",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Share with the class",
+   "groupId": "6eb0d3a8c282a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Self-evaluation",
+   "groupId": "727fd537c00224d",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice 1 ",
+   "groupId": "70e3d8872032cf9",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Oral practice 2",
+   "groupId": "70e3d8872052cf9",
+   "base": "audio-learn,oral-sentence",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "News report 1",
+   "groupId": "712d92220022a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "News report 2",
+   "groupId": "712d92220042a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Conversation",
+   "groupId": "712d92220072a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Passage",
+   "groupId": "712d922200a2a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "News report",
+   "groupId": "70e3d88720f2cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Conversation",
+   "groupId": "70e3d8872122cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "New words, new worlds",
+   "unit_url": "6eb0d3a8b002a2c",
+   "name": "Passage",
+   "groupId": "70e3d8872152cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4b19092a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 2",
+   "groupId": "70e437e6e002cb1",
+   "base": "basic-scoop-content-dropdown",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice",
+   "groupId": "7167fa5a30024c9",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4b190d2a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 2",
+   "groupId": "71044066a002cb1",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice",
+   "groupId": "7167fb3f6002af7",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice 1",
+   "groupId": "6eb0d4b19112a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice 2",
+   "groupId": "713e74bca002a89",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice",
+   "groupId": "713e775530020e5",
+   "base": "oral-sentence,oral-sentence,oral-sentence,oral-sentence",
+   "question_num": 4,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "AI dialogue",
+   "groupId": "713e78964002a89",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4b191e2a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 2",
+   "groupId": "712dcc7580020e5",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "News report",
+   "groupId": "6eb0d4b19272a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4b192b2a2c",
+   "base": "short_answer,sequence",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Exercise 2",
+   "groupId": "7104f2396002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Gather information",
+   "groupId": "6eb0d4b1a0a2a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice",
+   "groupId": "6eb0d4b1a1b2a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Plan your talk",
+   "groupId": "713e7e75c0020e5",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Give your talk",
+   "groupId": "6eb0d4b1a132a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Self-evaluation",
+   "groupId": "713e8a4d50020e5",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice 1",
+   "groupId": "70e3dd226032cf9",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice 2",
+   "groupId": "70e3dd226052cf9",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Oral practice 3",
+   "groupId": "712e3f0680020e5",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "News report 1",
+   "groupId": "712e40d46022a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "News report 2",
+   "groupId": "712e40d46042a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Conversation",
+   "groupId": "712e40d46072a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Passage",
+   "groupId": "712e40d460a2a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "News report",
+   "groupId": "70e3dd2260f2cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Conversation",
+   "groupId": "70e3dd226122cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Taste life!",
+   "unit_url": "6eb0d4b19002a2c",
+   "name": "Passage",
+   "groupId": "70e3dd226152cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4ee2092a2c",
+   "base": "multichoice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 2",
+   "groupId": "71055c759002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice",
+   "groupId": "7507f7413002cff",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4ee20d2a2c",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 2",
+   "groupId": "710564c8c002cb1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice",
+   "groupId": "7507f9368002cff",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 1",
+   "groupId": "716808aae002af7",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 2",
+   "groupId": "6eb0d4ee2112a2c",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice",
+   "groupId": "716813780002af7",
+   "base": "oral-sentence,oral-sentence",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "AI dialogue",
+   "groupId": "7168139560024c9",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4ee21e2a2c",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 2",
+   "groupId": "7254087440024fa",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "News report",
+   "groupId": "6eb0d4ee2272a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d4ee22b2a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Exercise 2",
+   "groupId": "711d868bc002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Gather information",
+   "groupId": "6eb0d4ee2382a2c",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice",
+   "groupId": "6eb0d4ee3092a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Plan your video",
+   "groupId": "6eb0d4ee23b2a2c",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Share with the class",
+   "groupId": "6eb0d4ee3012a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Self-evaluation",
+   "groupId": "7254e24de00224d",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 1",
+   "groupId": "70e3e29c6032cb1",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 2",
+   "groupId": "70e3e29c6052cb1",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 3",
+   "groupId": "72966778b00224d",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Oral practice 4",
+   "groupId": "70e3e29c6072cb1",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "News report 1",
+   "groupId": "712e5f7d5022a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "News report 2",
+   "groupId": "712e5f7d5042a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Conversation",
+   "groupId": "712e5f7d5072a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Passage",
+   "groupId": "712e5f7d50a2a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "News report",
+   "groupId": "70e3e29c60f2cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Conversation",
+   "groupId": "70e3e29c6122cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Handing it down",
+   "unit_url": "6eb0d4ee2002a2c",
+   "name": "Passage",
+   "groupId": "70e3e29c6152cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d5242092a2c",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 2",
+   "groupId": "711dea132002cb1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice",
+   "groupId": "750804769002da0",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d52420d2a2c",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 2",
+   "groupId": "711deb728002cb1",
+   "base": "basic-scoop-content,basic-scoop-content",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice",
+   "groupId": "750805211002da0",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice 1",
+   "groupId": "6eb0d5242112a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice 2",
+   "groupId": "71680a61b0024c9",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice",
+   "groupId": "750806d50002cff",
+   "base": "oral-sentence,oral-sentence,oral-sentence",
+   "question_num": 3,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "AI dialogue",
+   "groupId": "716815c630024c9",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d52421e2a2c",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 2",
+   "groupId": "725e71367002ccd",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "News report",
+   "groupId": "6eb0d5243042a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d5243082a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Exercise 2",
+   "groupId": "71231b4a9002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Gather information",
+   "groupId": "6eb0d5243152a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice",
+   "groupId": "6eb0d5243262a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Plan your radio show",
+   "groupId": "6eb0d5243182a2c",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Create your radio show",
+   "groupId": "6eb0d52431e2a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Self-evaluation",
+   "groupId": "727fd962c002ccd",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice 1",
+   "groupId": "70e3e4684032cb1",
+   "base": "oral-sentence,multichoice",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice 3",
+   "groupId": "70e3e4684072cb1",
+   "base": "audio-learn,role-play",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Oral practice 4",
+   "groupId": "725ec658400224d",
+   "base": "audio-learn,oralAloud",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "News report 1",
+   "groupId": "712e6164a022a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "News report 2",
+   "groupId": "712e6164a042a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Conversation",
+   "groupId": "712e6164a072a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Passage",
+   "groupId": "712e6164a0a2a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "News report",
+   "groupId": "70e3e46840f2cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Conversation",
+   "groupId": "70e3e4684122cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "The admirable",
+   "unit_url": "6eb0d5242002a2c",
+   "name": "Passage",
+   "groupId": "70e3e4684152cb1",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d554f092a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 2",
+   "groupId": "712397408002cb1",
+   "base": "basic-scoop-content-dropdown,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice",
+   "groupId": "750812bd6002cff",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d554f0d2a2c",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 2",
+   "groupId": "7123aab22002cb1",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice",
+   "groupId": "750813936002cff",
+   "base": "role-play",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice 1",
+   "groupId": "6eb0d554f112a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice 2",
+   "groupId": "71680bac60024c9",
+   "base": "dialog-follow",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice",
+   "groupId": "71681796c002af7",
+   "base": "oral-sentence,oral-sentence,oral-sentence,oral-sentence",
+   "question_num": 4,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "AI dialogue",
+   "groupId": "716817f0d002af7",
+   "base": "ai-spoken",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Warming up",
+   "groupId": "6eb0d554f1a2a2c",
+   "base": "multichoice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 1",
+   "groupId": "6eb0d554f1e2a2c",
+   "base": "sequence",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 2",
+   "groupId": "725f5c08f002ccd",
+   "base": "single-choice,short_answer",
+   "question_num": 2,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "News report",
+   "groupId": "6eb0d554f272a2c",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 1",
+   "groupId": "7123ecec0002cf9",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Exercise 2",
+   "groupId": "6eb0d554f2b2a2c",
+   "base": "short_answer",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Gather information",
+   "groupId": "6eb0d554f382a2c",
+   "base": "basic-scoop-content",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice",
+   "groupId": "6eb0d554f492a2c",
+   "base": "oral-sentence",
+   "question_num": 1,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Plan your presentation",
+   "groupId": "6eb0d554f3b2a2c",
+   "base": "writing",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Share with the class",
+   "groupId": "6eb0d554f412a2c",
+   "base": "multiFileUpload",
+   "question_num": 1,
+   "kind": "upload"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Self-evaluation",
+   "groupId": "727fd9ef6002ccd",
+   "base": "evaluation",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice 1",
+   "groupId": "70e3e61c8032cf9",
+   "base": "audio-learn,role-play",
+   "question_num": 2,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Oral practice 2",
+   "groupId": "70e3e61c8052cf9",
+   "base": "text-learn,multichoice,oralAloud",
+   "question_num": 3,
+   "kind": "oral"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "News report 1",
+   "groupId": "712e62c93022a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "News report 2",
+   "groupId": "712e62c93042a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Conversation",
+   "groupId": "712e62c93072a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Passage",
+   "groupId": "712e62c930a2a89",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "News report",
+   "groupId": "70e3e61c80f2cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Conversation",
+   "groupId": "70e3e61c8122cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  },
+  {
+   "book": "ls",
+   "unit": "Go green!",
+   "unit_url": "6eb0d554f002a2c",
+   "name": "Passage",
+   "groupId": "70e3e61c8152cf9",
+   "base": "single-choice",
+   "question_num": 1,
+   "kind": "other"
+  }
+ ]
+}
